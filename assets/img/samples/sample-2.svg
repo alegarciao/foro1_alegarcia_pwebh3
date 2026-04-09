@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Urban Curves</title>
+  <desc id="desc">Ilustracion tipografica de muestra.</desc>
+  <defs>
+    <linearGradient id="bg2" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#f4eeff"/>
+      <stop offset="100%" stop-color="#ceb5ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg2)"/>
+  <rect x="80" y="90" width="1040" height="720" rx="48" fill="#24163c" opacity="0.08"/>
+  <circle cx="945" cy="220" r="110" fill="#ffffff" opacity="0.32"/>
+  <text x="110" y="410" fill="#7a4de0" font-size="168" font-family="Georgia, serif" font-weight="700">Lunar</text>
+  <text x="190" y="560" fill="#24163c" font-size="190" font-family="Georgia, serif" font-style="italic">Curves</text>
+  <text x="116" y="660" fill="#7a4de0" font-size="30" font-family="Arial, sans-serif" letter-spacing="10">POSTER LETTERING STUDY</text>
+</svg>

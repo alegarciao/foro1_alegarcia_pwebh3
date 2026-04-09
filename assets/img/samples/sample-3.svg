@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Golden Flourish</title>
+  <desc id="desc">Ilustracion tipografica de muestra.</desc>
+  <defs>
+    <linearGradient id="bg3" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#fffaff"/>
+      <stop offset="100%" stop-color="#e2d2ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg3)"/>
+  <path d="M130 710C340 420 470 370 740 540C860 620 960 620 1080 470" fill="none" stroke="#7a4de0" stroke-width="14" stroke-linecap="round"/>
+  <path d="M860 210C930 150 1020 160 1070 250" fill="none" stroke="#c8b0ff" stroke-width="8" stroke-linecap="round"/>
+  <text x="130" y="370" fill="#342050" font-size="158" font-family="Georgia, serif" font-style="italic">Velvet</text>
+  <text x="215" y="520" fill="#7a4de0" font-size="180" font-family="Georgia, serif">Flourish</text>
+  <text x="136" y="620" fill="#6f5799" font-size="30" font-family="Arial, sans-serif" letter-spacing="8">BRANDING CALLIGRAPHY</text>
+</svg>
